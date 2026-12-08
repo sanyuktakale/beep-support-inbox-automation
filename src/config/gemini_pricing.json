@@ -1,0 +1,35 @@
+{
+  "default_model": "gemini-3.5-flash-lite",
+  "models": {
+    "gemini-3.5-flash-lite": {
+      "pricing_source": "https://ai.google.dev/gemini-api/docs/pricing",
+      "pricing_effective_date": "2026-12-08",
+      "free_tier": {
+        "input_rate_per_1m_usd": 0.0,
+        "output_rate_per_1m_usd": 0.0
+      },
+      "paid_tier": {
+        "input_rate_per_1m_usd": 0.30,
+        "output_rate_per_1m_usd": 2.50
+      }
+    },
+    "gemini-2.5-flash": {
+      "pricing_source": "https://ai.google.dev/gemini-api/docs/pricing",
+      "pricing_effective_date": "2026-12-08",
+      "free_tier": {
+        "input_rate_per_1m_usd": 0.0,
+        "output_rate_per_1m_usd": 0.0
+      },
+      "paid_tier": {
+        "input_rate_per_1m_usd": 0.30,
+        "output_rate_per_1m_usd": 2.50
+      }
+    }
+  },
+  "exchange_rate": {
+    "usd_to_inr": 93.0431,
+    "source": "Reserve Bank of India (RBI) reference rate",
+    "effective_date": "2026-12-04",
+    "env_override": "USD_TO_INR_RATE"
+  }
+}

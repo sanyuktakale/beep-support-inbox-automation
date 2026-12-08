@@ -1,0 +1,41 @@
+eval_id,message,true_intent,language_style,difficulty,notes
+IE_01,payment failed but money debited from my account,payment_failed,english,standard,Clear English payment debit failure
+IE_02,"UPI se pay kiya, amount deducted, access nahi mila",payment_failed,hinglish,overlapping_intent,Deduction + missing access must map to payment_failed
+IE_03,"paymet pending dikha rha hai, paisa kat gya",payment_failed,hinglish,spelling_variation,Misspelled payment + Hinglish shorthand
+IE_04,payment pending,payment_failed,english,short,Two-word payment failure status
+IE_05,I paid yesterday and still waiting for help,payment_failed,english,ambiguous,Underspecified payment issue without explicit failure/deduction words
+IE_06,"bought by mistake yesterday, need refund",refund_request,english,standard,Accidental purchase refund request
+IE_07,"refund chahiye please, galti se buy ho gaya",refund_request,hinglish,standard,Hinglish accidental purchase refund
+IE_08,refnd proces kya h? 2 din phle liya tha,refund_request,hinglish,spelling_variation,Abbreviated/misspelled Hinglish refund inquiry
+IE_09,refund?,refund_request,english,short,Single-word refund question
+IE_10,"bought yesterday, not what I expected, want my money back",refund_request,english,overlapping_intent,Money back phrasing without literal word refund
+IE_11,my certificate pdf never came after the final test,certificate_not_received,english,standard,Missing certificate PDF
+IE_12,"Test pass kiya, certificate kab milega?",certificate_not_received,hinglish,standard,Hinglish certificate timeline
+IE_13,certficate download link not wrking,certificate_not_received,english,spelling_variation,Typo in certificate and working
+IE_14,certificate?,certificate_not_received,english,short,Single-word certificate inquiry
+IE_15,"certificate pe name spelling galat hai, correction chahiye",certificate_not_received,hinglish,ambiguous,Name correction in Hinglish without explicit English phrase
+IE_16,"forgot password, no reset email",login_issue,english,standard,Password reset email missing
+IE_17,app me login karte hi logout ho jata hai,login_issue,hinglish,standard,Hinglish session logout loop
+IE_18,otp nhi aa rha logn ke liye,login_issue,hinglish,spelling_variation,Shorthand nhi/rha and typo logn
+IE_19,otp?,login_issue,english,short,Single-word OTP problem
+IE_20,"new phone pe account khul nahi raha, user invalid bol raha",login_issue,hinglish,ambiguous,Account access phrasing overlapping login vs course_access
+IE_21,videos are not loading in my course,course_access,english,standard,Video playback failure
+IE_22,module 3 locked even after payment,course_access,english,overlapping_intent,Contains word payment but is course_access
+IE_23,vedios load nhi ho rhi lesson 2 ki,course_access,hinglish,spelling_variation,Misspelled videos + Hinglish shorthand
+IE_24,locked,course_access,english,short,Single-word locked module complaint
+IE_25,"Sir app me kuch dikh nahi raha, problem ho raha hai",course_access,hinglish,ambiguous,Underspecified app visibility issue
+IE_26,price kya hai spoken english ka,price_question,hinglish,standard,Hinglish course price inquiry
+IE_27,is there any discount code available,price_question,english,standard,Discount code inquiry
+IE_28,studnt discunt milega kya?,price_question,hinglish,spelling_variation,Misspelled student discount
+IE_29,price?,price_question,english,short,Single-word price question
+IE_30,Bhai kisto me de sakte hain kya 1499?,price_question,hinglish,ambiguous,Colloquial Hindi 'kisto' (installments) instead of EMI
+IE_31,do you give placement guarantee,job_guarantee_question,english,standard,Placement guarantee inquiry
+IE_32,after certificate will companies call me,job_guarantee_question,english,overlapping_intent,Contains word certificate but asks about hiring
+IE_33,internshp dilwaoge kya course ke bad?,job_guarantee_question,hinglish,spelling_variation,Misspelled internship and baad
+IE_34,job guarantee?,job_guarantee_question,english,short,Two-word job guarantee question
+IE_35,Kya milega course ke baad career me?,job_guarantee_question,hinglish,ambiguous,Broad career outcome question
+IE_36,unsubscribe me please,stop_messages,english,standard,Explicit English unsubscribe
+IE_37,mat bhejo message baar baar,stop_messages,hinglish,standard,Hinglish opt-out request
+IE_38,pls unsubcribe my numbr,stop_messages,english,spelling_variation,Misspelled unsubscribe and number
+IE_39,STOP,stop_messages,english,short,Single-word STOP directive
+IE_40,please don't ping me on whatsapp again,stop_messages,english,ambiguous,Colloquial opt-out using 'ping me' instead of 'send messages'

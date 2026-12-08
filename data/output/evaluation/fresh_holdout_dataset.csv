@@ -1,0 +1,57 @@
+eval_id,message,true_intent,language_style,difficulty,notes
+FH_01,UPI gateway timed out after OTP verification and balance dropped by Rs 249,payment_failed,english,standard,Gateway timeout + balance deduction during payment
+FH_02,pytm se pese kategye par dashboard abhi bhi locked bata rha h,payment_failed,hinglish,spelling_variation,Paytm misspelled + money cut while dashboard stays locked
+FH_03,"receipt never generated even though bank SMS confirms Rs 1,499 debit",payment_failed,english,negation,Negation on receipt generation despite confirmed bank debit
+FH_04,"netbnk txn unsuccessful, amt debited",payment_failed,english,abbreviation,Abbreviated netbanking transaction failure with debit
+FH_05,paisa fasa,payment_failed,hinglish,short,Two-word Hindi stuck-payment message
+FH_06,course kholne jata hu toh checkout dubara khul jata hai jabki pay kar chuka,payment_failed,hinglish,overlapping_intent,Attempts to open course but checkout asks to pay again despite prior payment
+FH_07,checkout showed green tick then refreshed back to unpaid screen,payment_failed,english,ambiguous,Unsettled checkout state reverting to unpaid
+FH_08,want to opt for a refund since my college timings clash with live classes,refund_request,english,standard,Schedule clash refund inquiry
+FH_09,"galti se galat kors lelya, rfnd procss start krdo",refund_request,hinglish,spelling_variation,Accidental wrong course buy with misspelled Hinglish refund request
+FH_10,"haven't watched even 10% yet and it has been 2 days, please refund",refund_request,english,negation,Negation of high watch % paired with explicit 2-day refund ask
+FH_11,pls cancel order n waps do amt,refund_request,hinglish,abbreviation,Abbreviated cancel order + return amount request
+FH_12,revert fee,refund_request,english,short,Two-word fee reversal request
+FH_13,"1499 pay ho gya double bar, ek payment ka paisa return karo",refund_request,hinglish,overlapping_intent,Double payment occurred; asks to return excess payment
+FH_14,"I accidentally enrolled twice on the same email, need one reversed",refund_request,english,ambiguous,Accidental duplicate enrollment reversal
+FH_15,two days since my final assessment score updated and certificate hasn't arrived,certificate_not_received,english,standard,Delayed certificate after final assessment score
+FH_16,fnal exm pass kia kal pr certfkte mail pr nhi mila,certificate_not_received,hinglish,spelling_variation,Misspelled final exam passed + missing certificate email
+FH_17,"my surname has a typo on the generated certificate, need a fix",certificate_not_received,english,negation,Name/surname correction request on generated certificate
+FH_18,"cert link expire dikha rha, naya bhejo",certificate_not_received,hinglish,abbreviation,Abbreviated expired certificate link replacement request
+FH_19,naam galat,certificate_not_received,hinglish,short,Two-word Hindi name-error fragment on certificate
+FH_20,"finished all lectures and paid full Rs 249 fee, how do I get my completion PDF?",certificate_not_received,english,overlapping_intent,"Mentions 249 fee and lectures, core question asks for completion PDF"
+FH_21,portal pe badge dikh raha hai par downloadable doc kahan milega?,certificate_not_received,hinglish,ambiguous,Indirect Hindi phrasing asking where downloadable certificate document is
+FH_22,entering the verification code throws a session expired error,login_issue,english,standard,OTP/verification code session error
+FH_23,"paswrd rset link open nhi hora, login faled aa rha",login_issue,hinglish,spelling_variation,Misspelled password reset + login failed error
+FH_24,two-factor SMS is not coming to my registered SIM,login_issue,english,negation,Negation on two-factor auth SMS delivery
+FH_25,id pass glt bta rha,login_issue,hinglish,abbreviation,Abbreviated invalid ID/password message
+FH_26,locked out,login_issue,english,short,Two-word account lockout phrase
+FH_27,installment ke bajay pure 249 diye phir bhi account sign in block hai,login_issue,hinglish,overlapping_intent,"Mentions installment and 249, symptom is blocked account sign-in"
+FH_28,switched phones yesterday and app keeps spinning on welcome screen,login_issue,english,ambiguous,Device migration login/welcome-screen hang
+FH_29,chapter 5 stream freezes after thirty seconds on WiFi,course_access,english,standard,Video chapter stream freezing during playback
+FH_30,"modle 4 ki rcording chal nhi rhi, black scrn aa rhi",course_access,hinglish,spelling_variation,Misspelled module recording not playing / black screen
+FH_31,the practice dataset link inside SQL module doesn't download,course_access,english,negation,Negation on downloading course module dataset
+FH_32,vid aur audio sync nhi h,course_access,hinglish,abbreviation,Abbreviated video/audio playback defect
+FH_33,blank player,course_access,english,short,Two-word blank media player issue
+FH_34,"fee verify ho chuki hai, phir bhi Data Analytics Pro ka week 1 lock dikh raha",course_access,hinglish,overlapping_intent,"Mentions fee verified & Data Analytics Pro, symptom is week 1 locked"
+FH_35,purchased yesterday and now only preview clips appear in library,course_access,english,ambiguous,Full purchased course missing beyond preview clips
+FH_36,is the Rs 249 charge one-time or recurring monthly?,price_question,english,standard,Billing structure question about Rs 249 course fee
+FH_37,data analyitcs pro ki fess 1499 h ya alag gst lgega?,price_question,hinglish,spelling_variation,Misspelled Data Analytics Pro fees + GST question
+FH_38,do you accept part payments without using a credit card?,price_question,english,negation,Negation of credit card inside part-payment / EMI inquiry
+FH_39,discnt milega kya?,price_question,hinglish,abbreviation,Abbreviated Hinglish discount question
+FH_40,course tariff?,price_question,english,short,Two-word pricing terminology inquiry
+FH_41,kya 249 wale spoken english me bhi certificate free milta h?,price_question,hinglish,overlapping_intent,"Mentions certificate, asks whether certificate is included in Rs 249 fee"
+FH_42,compare the Rs 249 bundle versus Data Analytics Pro pricing,price_question,english,ambiguous,Tiered pricing comparison inquiry
+FH_43,what percentage of learners land interviews after completing this track?,job_guarantee_question,english,standard,Interview outcome rate inquiry
+FH_44,cource khtm hone pe kmpni me intrvw lgwate ho kya,job_guarantee_question,hinglish,spelling_variation,Heavily abbreviated Hinglish company interview placement ask
+FH_45,"you won't assure a job contract, right, only skill prep?",job_guarantee_question,english,negation,Negated phrasing verifying non-guaranteed job outcomes
+FH_46,placmnt assrnce?,job_guarantee_question,hinglish,abbreviation,Abbreviated two-word placement assurance query
+FH_47,hiring partners?,job_guarantee_question,english,short,Two-word employer-partner inquiry
+FH_48,1499 dene ke baad resume referral aur job support milta h kya?,job_guarantee_question,hinglish,overlapping_intent,"Mentions 1499 fee, core question asks about resume referral & job support"
+FH_49,do recruiters actually value this credential for entry-level roles?,job_guarantee_question,english,ambiguous,Employer recognition and entry-level hiring value question
+FH_50,please mute my contact from marketing reminders permanently,stop_messages,english,standard,Explicit marketing reminder opt-out request
+FH_51,whtsapp pr br br msg bhejna bnd kro,stop_messages,hinglish,spelling_variation,Misspelled WhatsApp repeated message stop command
+FH_52,don't alert me with promotional pings anymore,stop_messages,english,negation,Negation opt-out from promotional pings
+FH_53,no promo msgs,stop_messages,hinglish,abbreviation,Short abbreviated opt-out command
+FH_54,opt out,stop_messages,english,short,Standard two-word unsubscribe phrase
+FH_55,maine refund le liya hai ab course offers bhejna band karo,stop_messages,hinglish,overlapping_intent,"Mentions past refund, primary command is stop sending offers"
+FH_56,kindly take this mobile number off your campaign list,stop_messages,english,ambiguous,Campaign list removal request without literal word unsubscribe

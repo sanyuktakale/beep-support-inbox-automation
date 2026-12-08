@@ -1,0 +1,11 @@
+message_id,intent,draft_reply
+M017,payment_failed,"Sorry for the payment trouble. If the amount was debited, it will auto-reverse within 5-7 working days. Please share your UPI transaction ID so we can verify this for you."
+M023,refund_request,"Purchase ke 7 days ke andar agar 30% se kam course dekha ho toh full refund milta hai, warna refund nahi milta aur hum course switch offer karte hain. Eligibility check karne ke liye apni purchase date aur watched percentage share karein."
+M005,certificate_not_received,"Final test pass karne ke liye badhai. Certificate test pass karne ke 24 hours ke andar issue hota hai, aur name correction mein 48 hours lagte hain. Status check karne ke liye apna registered email ya phone number share karein."
+M006,login_issue,"Login issue ke liye maafi chahte hain. Kripya apna registered phone number ya email verify karein, network check karein, aur naya OTP ya password reset try karein. Problem bani rahe toh apna registered contact share karein."
+M089,course_access,"Sorry for the course access issue. Please refresh the app, log back in with your registered account, and check My Courses. If the module is still locked or not loading, share your registered number and course name."
+M003,price_question,"Hamare regular courses Rs 249 per course hain, aur Data Analytics Pro Rs 1,499 ka hai. Abhi koi discount code available nahi hai aur EMI option bhi available nahi hai. Batayein aap kaunsa course join karna chahte hain."
+M046,job_guarantee_question,"Hum job, placement, ya internship ki guarantee nahi dete hain. Hamare courses aapko practical skills sikhate hain, practice dete hain, aur completion par ek certificate provide karte hain."
+M004,stop_messages,Aapko unsubscribe kar diya gaya hai aur ab messages nahi aayenge.
+M033,job_guarantee_question,"Hum job, placement, ya internship ki guarantee nahi dete hain. Hamare courses aapko practical skills sikhate hain, practice dete hain, aur completion par ek certificate provide karte hain."
+M001,price_question,"Hamare regular courses Rs 249 per course hain, aur Data Analytics Pro Rs 1,499 ka hai. Abhi koi discount code available nahi hai aur EMI option bhi available nahi hai. Batayein aap kaunsa course join karna chahte hain."

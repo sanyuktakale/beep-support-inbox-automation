@@ -1,0 +1,9 @@
+true_intent,payment_failed,refund_request,certificate_not_received,login_issue,course_access,price_question,job_guarantee_question,stop_messages
+payment_failed,5,0,0,0,0,0,0,0
+refund_request,0,5,0,0,0,0,0,0
+certificate_not_received,0,0,5,0,0,0,0,0
+login_issue,0,0,0,5,0,0,0,0
+course_access,0,0,0,0,5,0,0,0
+price_question,0,0,0,0,0,5,0,0
+job_guarantee_question,0,0,0,0,0,0,5,0
+stop_messages,0,0,0,0,0,0,0,5

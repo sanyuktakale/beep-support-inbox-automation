@@ -1,0 +1,3 @@
+model_name,total_requests,successful_requests,failed_requests,input_tokens,output_tokens,total_tokens,input_cost_usd,output_cost_usd,total_cost_usd,exchange_rate_usd_inr,total_cost_inr,cost_per_message_inr,cost_per_1000_messages_inr,pricing_tier,pricing_effective_date
+gemini-3.5-flash-lite,0,0,0,Unavailable,Unavailable,Unavailable,Unavailable,Unavailable,Unavailable,93.0431,Unavailable,Unavailable,Unavailable,free_tier_actual,2026-12-08
+gemini-3.5-flash-lite,0,0,0,Unavailable,Unavailable,Unavailable,Unavailable,Unavailable,Unavailable,93.0431,Unavailable,Unavailable,Unavailable,paid_tier_estimate,2026-12-08

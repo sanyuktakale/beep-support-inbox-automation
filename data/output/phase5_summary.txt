@@ -1,0 +1,47 @@
+PHASE 5 EXPORT & API COST SUMMARY
+========================================
+Total customer messages exported: 200
+Selected draft replies exported: 10
+Approved replies (policy passed): 10
+Rejected replies (policy failed): 0
+
+Intent Distribution:
+  - payment_failed: 19 (9.5%)
+  - refund_request: 26 (13.0%)
+  - certificate_not_received: 24 (12.0%)
+  - login_issue: 25 (12.5%)
+  - course_access: 16 (8.0%)
+  - price_question: 34 (17.0%)
+  - job_guarantee_question: 23 (11.5%)
+  - stop_messages: 33 (16.5%)
+
+API Cost Report (model=gemini-3.5-flash-lite, usage_status=unavailable):
+  Pricing source: https://ai.google.dev/gemini-api/docs/pricing
+  Exchange rate source: Reserve Bank of India (RBI) reference rate (effective 2026-12-04)
+  - free_tier_actual (effective 2026-12-08): requests=0 (ok=0, failed=0), input_tokens=Unavailable, output_tokens=Unavailable, total_tokens=Unavailable, total_cost_usd=Unavailable, rate_usd_inr=93.0431, total_cost_inr=Unavailable, cost_per_message_inr=Unavailable, cost_per_1000_messages_inr=Unavailable
+  - paid_tier_estimate (effective 2026-12-08): requests=0 (ok=0, failed=0), input_tokens=Unavailable, output_tokens=Unavailable, total_tokens=Unavailable, total_cost_usd=Unavailable, rate_usd_inr=93.0431, total_cost_inr=Unavailable, cost_per_message_inr=Unavailable, cost_per_1000_messages_inr=Unavailable
+
+Limitation: No Gemini API usage records were generated because Phase 3 classification and Phase 4 reply generation completed deterministically with 0 API calls.
+
+Actual Run: messages=200, gemini_requests=0, gemini_api_charges=USD 0.00, token_usage=Not applicable / unavailable (0 API calls), actual_cost_per_1000_messages=USD 0.00 (excludes infrastructure, dev, and hosting costs).
+
+Reproducible Scenario Cost per 1,000 Messages (Hypothetical Estimates, NOT Actual Charges):
+  Assumptions: 350 input tokens/call, 20 output tokens/call, rate=93.0431 INR/USD
+  - 1% AI fallback (10 calls/1,000 msgs): free=USD 0.00, paid=USD 0.001550 (INR 0.1442)
+  - 5% AI fallback (50 calls/1,000 msgs): free=USD 0.00, paid=USD 0.007750 (INR 0.7211)
+  - 10% AI fallback (100 calls/1,000 msgs): free=USD 0.00, paid=USD 0.015500 (INR 1.4422)
+  - 100% AI fallback (1000 calls/1,000 msgs): free=USD 0.00, paid=USD 0.155000 (INR 14.4217)
+
+Output Files:
+  - Beep submission CSV:   /Users/sanyukta/Desktop/beep-support-inbox-automation/data/output/beep_submission.csv
+  - Excel workbook:        /Users/sanyukta/Desktop/beep-support-inbox-automation/data/output/support_results.xlsx
+  - Full inbox CSV:        /Users/sanyukta/Desktop/beep-support-inbox-automation/data/output/support_results.csv
+  - 3-col submission CSV:  /Users/sanyukta/Desktop/beep-support-inbox-automation/data/output/final_submission.csv
+  - Cost report CSV:       /Users/sanyukta/Desktop/beep-support-inbox-automation/data/output/cost_report.csv
+  - Cost scenarios CSV:    /Users/sanyukta/Desktop/beep-support-inbox-automation/data/output/cost_scenarios.csv
+  - Cost analysis MD:      /Users/sanyukta/Desktop/beep-support-inbox-automation/data/output/cost_analysis.md
+  - Summary text:          /Users/sanyukta/Desktop/beep-support-inbox-automation/data/output/phase5_summary.txt
+
+Google Sheets Import Instructions (no credentials or auto-upload required):
+  Option A (3-Col Beep Submission CSV): Open Google Sheets -> File -> Import -> Upload -> select data/output/beep_submission.csv -> Separator type: Detect automatically -> Import data.
+  Option B (Excel): Upload data/output/support_results.xlsx to Google Drive -> Right-click -> Open with Google Sheets (preserves all 4 tabs and formatting).

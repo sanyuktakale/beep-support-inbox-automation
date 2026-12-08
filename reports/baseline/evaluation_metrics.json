@@ -1,0 +1,416 @@
+{
+  "disclosure": {
+    "is_official_beep_labels": false,
+    "dataset_type": "Small internal manually labeled evaluation set",
+    "production_200_corpus_has_ground_truth": false,
+    "production_200_corpus_accuracy_claim": "Not measured: data/input/support_messages_200.csv has no official ground-truth labels."
+  },
+  "sample_size": 40,
+  "correct_examples": 30,
+  "accuracy": 0.75,
+  "macro_precision": 0.9167,
+  "macro_recall": 0.75,
+  "macro_f1": 0.7882,
+  "weighted_precision": 0.9167,
+  "weighted_recall": 0.75,
+  "weighted_f1": 0.7882,
+  "classification_sources": {
+    "rules": 21,
+    "fallback": 19
+  },
+  "human_review_recommended_count": 19,
+  "difficulty_breakdown": {
+    "standard": {
+      "total": 13,
+      "correct": 13,
+      "fallback_human_review": 0,
+      "accuracy": 1.0
+    },
+    "overlapping_intent": {
+      "total": 4,
+      "correct": 4,
+      "fallback_human_review": 0,
+      "accuracy": 1.0
+    },
+    "spelling_variation": {
+      "total": 8,
+      "correct": 3,
+      "fallback_human_review": 8,
+      "accuracy": 0.375
+    },
+    "short": {
+      "total": 8,
+      "correct": 8,
+      "fallback_human_review": 4,
+      "accuracy": 1.0
+    },
+    "ambiguous": {
+      "total": 7,
+      "correct": 2,
+      "fallback_human_review": 7,
+      "accuracy": 0.2857
+    }
+  },
+  "per_class": {
+    "payment_failed": {
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1": 0.8889,
+      "support": 5
+    },
+    "refund_request": {
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1": 0.8889,
+      "support": 5
+    },
+    "certificate_not_received": {
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1": 0.8889,
+      "support": 5
+    },
+    "login_issue": {
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1": 0.8889,
+      "support": 5
+    },
+    "course_access": {
+      "precision": 0.3333,
+      "recall": 1.0,
+      "f1": 0.5,
+      "support": 5
+    },
+    "price_question": {
+      "precision": 1.0,
+      "recall": 0.6,
+      "f1": 0.75,
+      "support": 5
+    },
+    "job_guarantee_question": {
+      "precision": 1.0,
+      "recall": 0.6,
+      "f1": 0.75,
+      "support": 5
+    },
+    "stop_messages": {
+      "precision": 1.0,
+      "recall": 0.6,
+      "f1": 0.75,
+      "support": 5
+    }
+  },
+  "confusion_matrix": {
+    "payment_failed": {
+      "payment_failed": 4,
+      "refund_request": 0,
+      "certificate_not_received": 0,
+      "login_issue": 0,
+      "course_access": 1,
+      "price_question": 0,
+      "job_guarantee_question": 0,
+      "stop_messages": 0
+    },
+    "refund_request": {
+      "payment_failed": 0,
+      "refund_request": 4,
+      "certificate_not_received": 0,
+      "login_issue": 0,
+      "course_access": 1,
+      "price_question": 0,
+      "job_guarantee_question": 0,
+      "stop_messages": 0
+    },
+    "certificate_not_received": {
+      "payment_failed": 0,
+      "refund_request": 0,
+      "certificate_not_received": 4,
+      "login_issue": 0,
+      "course_access": 1,
+      "price_question": 0,
+      "job_guarantee_question": 0,
+      "stop_messages": 0
+    },
+    "login_issue": {
+      "payment_failed": 0,
+      "refund_request": 0,
+      "certificate_not_received": 0,
+      "login_issue": 4,
+      "course_access": 1,
+      "price_question": 0,
+      "job_guarantee_question": 0,
+      "stop_messages": 0
+    },
+    "course_access": {
+      "payment_failed": 0,
+      "refund_request": 0,
+      "certificate_not_received": 0,
+      "login_issue": 0,
+      "course_access": 5,
+      "price_question": 0,
+      "job_guarantee_question": 0,
+      "stop_messages": 0
+    },
+    "price_question": {
+      "payment_failed": 0,
+      "refund_request": 0,
+      "certificate_not_received": 0,
+      "login_issue": 0,
+      "course_access": 2,
+      "price_question": 3,
+      "job_guarantee_question": 0,
+      "stop_messages": 0
+    },
+    "job_guarantee_question": {
+      "payment_failed": 0,
+      "refund_request": 0,
+      "certificate_not_received": 0,
+      "login_issue": 0,
+      "course_access": 2,
+      "price_question": 0,
+      "job_guarantee_question": 3,
+      "stop_messages": 0
+    },
+    "stop_messages": {
+      "payment_failed": 0,
+      "refund_request": 0,
+      "certificate_not_received": 0,
+      "login_issue": 0,
+      "course_access": 2,
+      "price_question": 0,
+      "job_guarantee_question": 0,
+      "stop_messages": 3
+    }
+  },
+  "error_and_human_review_cases": [
+    {
+      "eval_id": "IE_03",
+      "message": "paymet pending dikha rha hai, paisa kat gya",
+      "difficulty": "spelling_variation",
+      "true_intent": "payment_failed",
+      "predicted_intent": "payment_failed",
+      "correct": true,
+      "source": "fallback",
+      "status": "gemini_unavailable",
+      "needs_human_review": true,
+      "recommendation": "Route to Gemini fallback (when enabled) or human agent review due to ambiguity / missing deterministic rule coverage."
+    },
+    {
+      "eval_id": "IE_05",
+      "message": "I paid yesterday and still waiting for help",
+      "difficulty": "ambiguous",
+      "true_intent": "payment_failed",
+      "predicted_intent": "course_access",
+      "correct": false,
+      "source": "fallback",
+      "status": "gemini_unavailable",
+      "needs_human_review": true,
+      "recommendation": "Route to Gemini fallback (when enabled) or human agent review due to ambiguity / missing deterministic rule coverage."
+    },
+    {
+      "eval_id": "IE_08",
+      "message": "refnd proces kya h? 2 din phle liya tha",
+      "difficulty": "spelling_variation",
+      "true_intent": "refund_request",
+      "predicted_intent": "course_access",
+      "correct": false,
+      "source": "fallback",
+      "status": "gemini_unavailable",
+      "needs_human_review": true,
+      "recommendation": "Route to Gemini fallback (when enabled) or human agent review due to ambiguity / missing deterministic rule coverage."
+    },
+    {
+      "eval_id": "IE_13",
+      "message": "certficate download link not wrking",
+      "difficulty": "spelling_variation",
+      "true_intent": "certificate_not_received",
+      "predicted_intent": "course_access",
+      "correct": false,
+      "source": "fallback",
+      "status": "gemini_unavailable",
+      "needs_human_review": true,
+      "recommendation": "Route to Gemini fallback (when enabled) or human agent review due to ambiguity / missing deterministic rule coverage."
+    },
+    {
+      "eval_id": "IE_14",
+      "message": "certificate?",
+      "difficulty": "short",
+      "true_intent": "certificate_not_received",
+      "predicted_intent": "certificate_not_received",
+      "correct": true,
+      "source": "fallback",
+      "status": "gemini_unavailable",
+      "needs_human_review": true,
+      "recommendation": "Route to Gemini fallback (when enabled) or human agent review due to ambiguity / missing deterministic rule coverage."
+    },
+    {
+      "eval_id": "IE_15",
+      "message": "certificate pe name spelling galat hai, correction chahiye",
+      "difficulty": "ambiguous",
+      "true_intent": "certificate_not_received",
+      "predicted_intent": "certificate_not_received",
+      "correct": true,
+      "source": "fallback",
+      "status": "gemini_unavailable",
+      "needs_human_review": true,
+      "recommendation": "Route to Gemini fallback (when enabled) or human agent review due to ambiguity / missing deterministic rule coverage."
+    },
+    {
+      "eval_id": "IE_18",
+      "message": "otp nhi aa rha logn ke liye",
+      "difficulty": "spelling_variation",
+      "true_intent": "login_issue",
+      "predicted_intent": "login_issue",
+      "correct": true,
+      "source": "fallback",
+      "status": "gemini_unavailable",
+      "needs_human_review": true,
+      "recommendation": "Route to Gemini fallback (when enabled) or human agent review due to ambiguity / missing deterministic rule coverage."
+    },
+    {
+      "eval_id": "IE_19",
+      "message": "otp?",
+      "difficulty": "short",
+      "true_intent": "login_issue",
+      "predicted_intent": "login_issue",
+      "correct": true,
+      "source": "fallback",
+      "status": "gemini_unavailable",
+      "needs_human_review": true,
+      "recommendation": "Route to Gemini fallback (when enabled) or human agent review due to ambiguity / missing deterministic rule coverage."
+    },
+    {
+      "eval_id": "IE_20",
+      "message": "new phone pe account khul nahi raha, user invalid bol raha",
+      "difficulty": "ambiguous",
+      "true_intent": "login_issue",
+      "predicted_intent": "course_access",
+      "correct": false,
+      "source": "fallback",
+      "status": "gemini_unavailable",
+      "needs_human_review": true,
+      "recommendation": "Route to Gemini fallback (when enabled) or human agent review due to ambiguity / missing deterministic rule coverage."
+    },
+    {
+      "eval_id": "IE_23",
+      "message": "vedios load nhi ho rhi lesson 2 ki",
+      "difficulty": "spelling_variation",
+      "true_intent": "course_access",
+      "predicted_intent": "course_access",
+      "correct": true,
+      "source": "fallback",
+      "status": "gemini_unavailable",
+      "needs_human_review": true,
+      "recommendation": "Route to Gemini fallback (when enabled) or human agent review due to ambiguity / missing deterministic rule coverage."
+    },
+    {
+      "eval_id": "IE_24",
+      "message": "locked",
+      "difficulty": "short",
+      "true_intent": "course_access",
+      "predicted_intent": "course_access",
+      "correct": true,
+      "source": "fallback",
+      "status": "gemini_unavailable",
+      "needs_human_review": true,
+      "recommendation": "Route to Gemini fallback (when enabled) or human agent review due to ambiguity / missing deterministic rule coverage."
+    },
+    {
+      "eval_id": "IE_25",
+      "message": "Sir app me kuch dikh nahi raha, problem ho raha hai",
+      "difficulty": "ambiguous",
+      "true_intent": "course_access",
+      "predicted_intent": "course_access",
+      "correct": true,
+      "source": "fallback",
+      "status": "gemini_unavailable",
+      "needs_human_review": true,
+      "recommendation": "Route to Gemini fallback (when enabled) or human agent review due to ambiguity / missing deterministic rule coverage."
+    },
+    {
+      "eval_id": "IE_28",
+      "message": "studnt discunt milega kya?",
+      "difficulty": "spelling_variation",
+      "true_intent": "price_question",
+      "predicted_intent": "course_access",
+      "correct": false,
+      "source": "fallback",
+      "status": "gemini_unavailable",
+      "needs_human_review": true,
+      "recommendation": "Route to Gemini fallback (when enabled) or human agent review due to ambiguity / missing deterministic rule coverage."
+    },
+    {
+      "eval_id": "IE_29",
+      "message": "price?",
+      "difficulty": "short",
+      "true_intent": "price_question",
+      "predicted_intent": "price_question",
+      "correct": true,
+      "source": "fallback",
+      "status": "gemini_unavailable",
+      "needs_human_review": true,
+      "recommendation": "Route to Gemini fallback (when enabled) or human agent review due to ambiguity / missing deterministic rule coverage."
+    },
+    {
+      "eval_id": "IE_30",
+      "message": "Bhai kisto me de sakte hain kya 1499?",
+      "difficulty": "ambiguous",
+      "true_intent": "price_question",
+      "predicted_intent": "course_access",
+      "correct": false,
+      "source": "fallback",
+      "status": "gemini_unavailable",
+      "needs_human_review": true,
+      "recommendation": "Route to Gemini fallback (when enabled) or human agent review due to ambiguity / missing deterministic rule coverage."
+    },
+    {
+      "eval_id": "IE_33",
+      "message": "internshp dilwaoge kya course ke bad?",
+      "difficulty": "spelling_variation",
+      "true_intent": "job_guarantee_question",
+      "predicted_intent": "course_access",
+      "correct": false,
+      "source": "fallback",
+      "status": "gemini_unavailable",
+      "needs_human_review": true,
+      "recommendation": "Route to Gemini fallback (when enabled) or human agent review due to ambiguity / missing deterministic rule coverage."
+    },
+    {
+      "eval_id": "IE_35",
+      "message": "Kya milega course ke baad career me?",
+      "difficulty": "ambiguous",
+      "true_intent": "job_guarantee_question",
+      "predicted_intent": "course_access",
+      "correct": false,
+      "source": "fallback",
+      "status": "gemini_unavailable",
+      "needs_human_review": true,
+      "recommendation": "Route to Gemini fallback (when enabled) or human agent review due to ambiguity / missing deterministic rule coverage."
+    },
+    {
+      "eval_id": "IE_38",
+      "message": "pls unsubcribe my numbr",
+      "difficulty": "spelling_variation",
+      "true_intent": "stop_messages",
+      "predicted_intent": "course_access",
+      "correct": false,
+      "source": "fallback",
+      "status": "gemini_unavailable",
+      "needs_human_review": true,
+      "recommendation": "Route to Gemini fallback (when enabled) or human agent review due to ambiguity / missing deterministic rule coverage."
+    },
+    {
+      "eval_id": "IE_40",
+      "message": "please don't ping me on whatsapp again",
+      "difficulty": "ambiguous",
+      "true_intent": "stop_messages",
+      "predicted_intent": "course_access",
+      "correct": false,
+      "source": "fallback",
+      "status": "gemini_unavailable",
+      "needs_human_review": true,
+      "recommendation": "Route to Gemini fallback (when enabled) or human agent review due to ambiguity / missing deterministic rule coverage."
+    }
+  ]
+}

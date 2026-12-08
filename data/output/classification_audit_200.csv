@@ -1,0 +1,201 @@
+message_id,intent,confidence,source,needs_human_review,matched_rules,evidence
+M001,price_question,0.91,rules,false,pricing_discounts_and_emi,pricing:price_fee
+M002,job_guarantee_question,0.93,rules,false,job_guarantee_and_placement,career:job_placement|guarantee
+M003,price_question,0.91,rules,false,pricing_discounts_and_emi,pricing:discount
+M004,stop_messages,0.95,rules,false,stop_opt_out_phrases,opt_out:mat_bhejo
+M005,certificate_not_received,0.92,rules,false,certificate_delivery_and_download,certificate:certificate|test_completion|download_pdf
+M006,login_issue,0.92,rules,false,login_and_auth_issues,auth:otp|login_logout
+M007,stop_messages,0.95,rules,false,stop_opt_out_phrases,opt_out:mat_bhejo
+M008,price_question,0.91,rules,false,pricing_discounts_and_emi,pricing:discount
+M009,stop_messages,0.95,rules,false,stop_opt_out_phrases,opt_out:stop|dont_ping_send
+M010,payment_failed,0.94,rules,false,payment_failed_and_deducted,payment:debited_deducted; course:course_module
+M011,login_issue,0.92,rules,false,login_and_auth_issues,auth:otp|login_logout
+M012,refund_request,0.95,rules,false,refund_explicit|refund_general,refund:refund
+M013,certificate_not_received,0.92,rules,false,certificate_delivery_and_download,certificate:certificate|test_completion|download_pdf
+M014,login_issue,0.92,rules,false,login_and_auth_issues,auth:otp|login_logout
+M015,stop_messages,0.95,rules,false,stop_opt_out_phrases,opt_out:unsubscribe
+M016,refund_request,0.95,rules,false,refund_explicit|refund_general,refund:cancel_order|money_back
+M017,payment_failed,0.94,rules,false,payment_failed_and_deducted,payment:payment_word|debited_deducted|failed_pending
+M018,payment_failed,0.94,rules,false,payment_failed_and_deducted,payment:payment_word|debited_deducted|failed_pending
+M019,login_issue,0.92,rules,false,login_and_auth_issues,course:course_module; auth:login_logout
+M020,price_question,0.91,rules,false,pricing_discounts_and_emi,pricing:discount
+M021,price_question,0.91,rules,false,pricing_discounts_and_emi,course:course_module; pricing:expensive
+M022,job_guarantee_question,0.93,rules,false,job_guarantee_and_placement,certificate:certificate; career:companies_call
+M023,refund_request,0.95,rules,false,refund_explicit|refund_general,refund:refund|by_mistake
+M024,price_question,0.91,rules,false,pricing_discounts_and_emi,course:course_module; pricing:price_fee|emi_installment
+M025,price_question,0.91,rules,false,pricing_discounts_and_emi,pricing:discount
+M026,certificate_not_received,0.92,rules,false,certificate_delivery_and_download,certificate:certificate|test_completion|download_pdf
+M027,price_question,0.91,rules,false,pricing_discounts_and_emi,pricing:discount
+M028,stop_messages,0.95,rules,false,stop_directive_standalone,opt_out:stop
+M029,stop_messages,0.95,rules,false,stop_opt_out_phrases,opt_out:stop|dont_ping_send
+M030,payment_failed,0.94,rules,false,payment_failed_and_deducted,payment:payment_word|debited_deducted|failed_pending
+M031,course_access,0.91,rules,false,course_and_content_access,course:course_module|purchased_find
+M032,login_issue,0.92,rules,false,login_and_auth_issues,auth:otp|login_logout
+M033,job_guarantee_question,0.93,rules,false,job_guarantee_and_placement,course:course_module; career:internship
+M034,price_question,0.91,rules,false,pricing_discounts_and_emi,pricing:price_fee
+M035,price_question,0.91,rules,false,pricing_discounts_and_emi,pricing:discount
+M036,price_question,0.91,rules,false,pricing_discounts_and_emi,pricing:price_fee
+M037,login_issue,0.92,rules,false,login_and_auth_issues,auth:otp|login_logout
+M038,certificate_not_received,0.92,rules,false,certificate_delivery_and_download,certificate:certificate|test_completion
+M039,login_issue,0.92,rules,false,login_and_auth_issues,auth:login_logout|user_account_error
+M040,refund_request,0.95,rules,false,refund_explicit|refund_general,refund:cancel_order|money_back
+M041,login_issue,0.92,rules,false,login_and_auth_issues,auth:password_reset
+M042,course_access,0.91,rules,false,course_and_content_access,course:course_module|playback_visibility
+M043,stop_messages,0.95,rules,false,stop_directive_standalone,opt_out:stop
+M044,stop_messages,0.95,rules,false,stop_directive_standalone,opt_out:stop
+M045,login_issue,0.92,rules,false,login_and_auth_issues,auth:login_logout|user_account_error
+M046,job_guarantee_question,0.93,rules,false,job_guarantee_and_placement,career:job_placement|guarantee
+M047,price_question,0.91,rules,false,pricing_discounts_and_emi,pricing:discount
+M048,refund_request,0.95,rules,false,refund_explicit|refund_general,refund:refund
+M049,certificate_not_received,0.92,rules,false,certificate_delivery_and_download,certificate:certificate|download_pdf
+M050,job_guarantee_question,0.93,rules,false,job_guarantee_and_placement,certificate:certificate; career:companies_call
+M051,stop_messages,0.95,rules,false,stop_opt_out_phrases,opt_out:stop|dont_ping_send
+M052,login_issue,0.92,rules,false,login_and_auth_issues,auth:login_logout
+M053,payment_failed,0.94,rules,false,payment_failed_and_deducted,payment:payment_word|debited_deducted|failed_pending
+M054,refund_request,0.95,rules,false,refund_explicit|refund_general,refund:cancel_order|money_back
+M055,payment_failed,0.94,rules,false,payment_failed_and_deducted,payment:payment_word|debited_deducted|failed_pending
+M056,job_guarantee_question,0.93,rules,false,job_guarantee_and_placement,career:job_placement|guarantee
+M057,certificate_not_received,0.92,rules,false,certificate_delivery_and_download,certificate:certificate|test_completion
+M058,stop_messages,0.95,rules,false,stop_opt_out_phrases,opt_out:remove_number
+M059,refund_request,0.95,rules,false,refund_explicit|refund_general,refund:refund|by_mistake
+M060,refund_request,0.95,rules,false,refund_explicit|refund_general,refund:refund|by_mistake
+M061,course_access,0.91,rules,false,course_and_content_access,payment:payment_word; course:course_module|locked
+M062,price_question,0.91,rules,false,pricing_discounts_and_emi,course:course_module; pricing:price_fee|emi_installment
+M063,certificate_not_received,0.92,rules,false,certificate_delivery_and_download,certificate:certificate|download_pdf
+M064,stop_messages,0.95,rules,false,stop_opt_out_phrases,opt_out:remove_number
+M065,price_question,0.91,rules,false,pricing_discounts_and_emi,pricing:price_fee
+M066,job_guarantee_question,0.93,rules,false,job_guarantee_and_placement,career:job_placement|guarantee
+M067,job_guarantee_question,0.93,rules,false,job_guarantee_and_placement,course:course_module; career:internship
+M068,refund_request,0.95,rules,false,refund_explicit|refund_general,refund:refund|by_mistake
+M069,price_question,0.91,rules,false,pricing_discounts_and_emi,pricing:discount
+M070,stop_messages,0.95,rules,false,stop_opt_out_phrases,opt_out:remove_number
+M071,payment_failed,0.94,rules,false,payment_failed_and_deducted,payment:payment_word|debited_deducted|failed_pending
+M072,price_question,0.91,rules,false,pricing_discounts_and_emi,pricing:discount
+M073,login_issue,0.92,rules,false,login_and_auth_issues,auth:login_logout
+M074,stop_messages,0.95,rules,false,stop_directive_standalone,opt_out:stop
+M075,price_question,0.91,rules,false,pricing_discounts_and_emi,pricing:discount
+M076,certificate_not_received,0.92,rules,false,certificate_delivery_and_download,certificate:certificate|test_completion|download_pdf
+M077,price_question,0.91,rules,false,pricing_discounts_and_emi,pricing:discount
+M078,login_issue,0.92,rules,false,login_and_auth_issues,auth:otp|login_logout
+M079,stop_messages,0.95,rules,false,stop_opt_out_phrases,opt_out:mat_bhejo
+M080,payment_failed,0.94,rules,false,payment_failed_and_deducted,payment:upi_gateway|paid|debited_deducted
+M081,stop_messages,0.95,rules,false,stop_directive_standalone,opt_out:stop
+M082,job_guarantee_question,0.93,rules,false,job_guarantee_and_placement,course:course_module; career:job_placement
+M083,stop_messages,0.95,rules,false,stop_opt_out_phrases,opt_out:remove_number
+M084,certificate_not_received,0.92,rules,false,certificate_delivery_and_download,certificate:certificate|download_pdf
+M085,payment_failed,0.94,rules,false,payment_failed_and_deducted,payment:paid|payment_word|failed_pending; pricing:price_fee
+M086,certificate_not_received,0.92,rules,false,certificate_delivery_and_download,certificate:certificate|test_completion|download_pdf
+M087,price_question,0.91,rules,false,pricing_discounts_and_emi,course:course_module; pricing:expensive
+M088,price_question,0.91,rules,false,pricing_discounts_and_emi,pricing:price_fee
+M089,course_access,0.91,rules,false,course_and_content_access,payment:payment_word; course:course_module|locked
+M090,login_issue,0.92,rules,false,login_and_auth_issues,auth:login_logout
+M091,course_access,0.91,rules,false,course_and_content_access,payment:payment_word; course:course_module|locked
+M092,job_guarantee_question,0.93,rules,false,job_guarantee_and_placement,career:job_placement|guarantee
+M093,certificate_not_received,0.92,rules,false,certificate_delivery_and_download,certificate:certificate|test_completion
+M094,stop_messages,0.95,rules,false,stop_opt_out_phrases,opt_out:mat_bhejo
+M095,course_access,0.91,rules,false,course_and_content_access,course:course_module|playback_visibility
+M096,stop_messages,0.95,rules,false,stop_opt_out_phrases,opt_out:unsubscribe
+M097,refund_request,0.95,rules,false,refund_explicit|refund_general,refund:refund|by_mistake
+M098,refund_request,0.95,rules,false,refund_explicit|refund_general,refund:refund|by_mistake
+M099,certificate_not_received,0.92,rules,false,certificate_delivery_and_download,certificate:certificate|test_completion
+M100,login_issue,0.92,rules,false,login_and_auth_issues,auth:login_logout
+M101,stop_messages,0.95,rules,false,stop_opt_out_phrases,opt_out:unsubscribe
+M102,price_question,0.91,rules,false,pricing_discounts_and_emi,pricing:discount
+M103,certificate_not_received,0.92,rules,false,certificate_delivery_and_download,course:course_module; certificate:certificate|test_completion|download_pdf
+M104,certificate_not_received,0.92,rules,false,certificate_delivery_and_download,certificate:certificate|test_completion|download_pdf
+M105,stop_messages,0.95,rules,false,stop_opt_out_phrases,opt_out:remove_number
+M106,login_issue,0.92,rules,false,login_and_auth_issues,auth:otp|login_logout
+M107,refund_request,0.95,rules,false,refund_explicit|refund_general,refund:refund|by_mistake
+M108,price_question,0.91,rules,false,pricing_discounts_and_emi,course:course_module; pricing:expensive
+M109,certificate_not_received,0.92,rules,false,certificate_delivery_and_download,certificate:certificate|test_completion|download_pdf
+M110,stop_messages,0.95,rules,false,stop_opt_out_phrases,opt_out:stop|dont_ping_send
+M111,certificate_not_received,0.92,rules,false,certificate_delivery_and_download,certificate:certificate|download_pdf
+M112,refund_request,0.95,rules,false,refund_explicit|refund_general,refund:refund|by_mistake
+M113,course_access,0.91,rules,false,course_and_content_access,payment:payment_word; course:course_module|locked
+M114,refund_request,0.95,rules,false,refund_explicit|refund_general,course:course_module; refund:refund|by_mistake
+M115,job_guarantee_question,0.93,rules,false,job_guarantee_and_placement,certificate:certificate; career:companies_call
+M116,refund_request,0.95,rules,false,refund_explicit|refund_general,refund:cancel_order|money_back
+M117,payment_failed,0.94,rules,false,payment_failed_and_deducted,payment:paid|payment_word|failed_pending; pricing:price_fee
+M118,certificate_not_received,0.92,rules,false,certificate_delivery_and_download,certificate:certificate|test_completion|download_pdf
+M119,refund_request,0.95,rules,false,refund_explicit|refund_general,refund:refund|by_mistake
+M120,certificate_not_received,0.92,rules,false,certificate_delivery_and_download,certificate:certificate|test_completion|download_pdf
+M121,refund_request,0.95,rules,false,refund_explicit|refund_general,refund:cancel_order|money_back
+M122,certificate_not_received,0.92,rules,false,certificate_delivery_and_download,course:course_module; certificate:certificate|test_completion|download_pdf
+M123,job_guarantee_question,0.93,rules,false,job_guarantee_and_placement,certificate:certificate; career:companies_call
+M124,price_question,0.91,rules,false,pricing_discounts_and_emi,pricing:price_fee
+M125,certificate_not_received,0.92,rules,false,certificate_delivery_and_download,course:course_module; certificate:certificate|test_completion|download_pdf
+M126,refund_request,0.95,rules,false,refund_explicit|refund_general,refund:cancel_order|money_back
+M127,refund_request,0.95,rules,false,refund_explicit|refund_general,refund:refund|by_mistake
+M128,certificate_not_received,0.92,rules,false,certificate_delivery_and_download,certificate:certificate|download_pdf
+M129,price_question,0.91,rules,false,pricing_discounts_and_emi,pricing:price_fee
+M130,refund_request,0.95,rules,false,refund_explicit|refund_general,refund:refund
+M131,job_guarantee_question,0.93,rules,false,job_guarantee_and_placement,career:job_placement|guarantee
+M132,price_question,0.91,rules,false,pricing_discounts_and_emi,course:course_module; pricing:expensive
+M133,payment_failed,0.94,rules,false,payment_failed_and_deducted,payment:payment_word|debited_deducted|failed_pending
+M134,price_question,0.91,rules,false,pricing_discounts_and_emi,pricing:price_fee
+M135,price_question,0.91,rules,false,pricing_discounts_and_emi,course:course_module; pricing:expensive
+M136,stop_messages,0.95,rules,false,stop_opt_out_phrases,opt_out:remove_number
+M137,payment_failed,0.94,rules,false,payment_failed_and_deducted,payment:upi_gateway|paid|debited_deducted
+M138,price_question,0.91,rules,false,pricing_discounts_and_emi,course:course_module; pricing:expensive
+M139,price_question,0.91,rules,false,pricing_discounts_and_emi,course:course_module; pricing:expensive
+M140,refund_request,0.95,rules,false,refund_explicit|refund_general,refund:refund
+M141,login_issue,0.92,rules,false,login_and_auth_issues,auth:password_reset
+M142,login_issue,0.92,rules,false,login_and_auth_issues,auth:otp|login_logout
+M143,price_question,0.91,rules,false,pricing_discounts_and_emi,pricing:price_fee
+M144,course_access,0.91,rules,false,course_and_content_access,course:course_module|playback_visibility
+M145,stop_messages,0.95,rules,false,stop_directive_standalone,opt_out:stop
+M146,job_guarantee_question,0.93,rules,false,job_guarantee_and_placement,course:course_module; career:internship
+M147,course_access,0.91,rules,false,course_and_content_access,payment:payment_word; course:course_module|locked
+M148,price_question,0.91,rules,false,pricing_discounts_and_emi,pricing:price_fee
+M149,login_issue,0.92,rules,false,login_and_auth_issues,auth:otp|login_logout
+M150,course_access,0.91,rules,false,course_and_content_access,course:course_module|playback_visibility
+M151,stop_messages,0.95,rules,false,stop_opt_out_phrases,opt_out:mat_bhejo
+M152,payment_failed,0.94,rules,false,payment_failed_and_deducted,payment:debited_deducted; course:course_module
+M153,course_access,0.91,rules,false,course_and_content_access,course:course_module|playback_visibility
+M154,price_question,0.91,rules,false,pricing_discounts_and_emi,pricing:price_fee
+M155,price_question,0.91,rules,false,pricing_discounts_and_emi,pricing:discount
+M156,certificate_not_received,0.92,rules,false,certificate_delivery_and_download,certificate:certificate|test_completion
+M157,payment_failed,0.94,rules,false,payment_failed_and_deducted,payment:payment_word|debited_deducted|failed_pending
+M158,stop_messages,0.95,rules,false,stop_opt_out_phrases,opt_out:mat_bhejo
+M159,job_guarantee_question,0.93,rules,false,job_guarantee_and_placement,course:course_module; career:job_placement
+M160,payment_failed,0.94,rules,false,payment_failed_and_deducted,payment:debited_deducted; course:course_module
+M161,refund_request,0.95,rules,false,refund_explicit|refund_general,refund:cancel_order|money_back
+M162,refund_request,0.95,rules,false,refund_explicit|refund_general,refund:refund|by_mistake
+M163,job_guarantee_question,0.93,rules,false,job_guarantee_and_placement,course:course_module; career:job_placement
+M164,login_issue,0.92,rules,false,login_and_auth_issues,auth:login_logout|user_account_error
+M165,login_issue,0.92,rules,false,login_and_auth_issues,auth:login_logout|user_account_error
+M166,payment_failed,0.94,rules,false,payment_failed_and_deducted,payment:payment_word|debited_deducted|failed_pending
+M167,refund_request,0.95,rules,false,refund_explicit|refund_general,refund:refund|by_mistake
+M168,job_guarantee_question,0.93,rules,false,job_guarantee_and_placement,course:course_module; career:internship
+M169,certificate_not_received,0.92,rules,false,certificate_delivery_and_download,certificate:certificate|test_completion|download_pdf
+M170,refund_request,0.95,rules,false,refund_explicit|refund_general,course:course_module; refund:refund|by_mistake
+M171,login_issue,0.92,rules,false,login_and_auth_issues,auth:password_reset
+M172,stop_messages,0.95,rules,false,stop_opt_out_phrases,opt_out:stop|dont_ping_send
+M173,login_issue,0.92,rules,false,login_and_auth_issues,auth:password_reset
+M174,payment_failed,0.94,rules,false,payment_failed_and_deducted,payment:upi_gateway|paid|debited_deducted
+M175,login_issue,0.92,rules,false,login_and_auth_issues,auth:login_logout|user_account_error
+M176,job_guarantee_question,0.93,rules,false,job_guarantee_and_placement,course:course_module; career:internship
+M177,course_access,0.91,rules,false,course_and_content_access,payment:payment_word; course:course_module|locked
+M178,stop_messages,0.95,rules,false,stop_opt_out_phrases,opt_out:mat_bhejo
+M179,stop_messages,0.95,rules,false,stop_directive_standalone,opt_out:stop
+M180,stop_messages,0.95,rules,false,stop_directive_standalone,opt_out:stop
+M181,stop_messages,0.95,rules,false,stop_opt_out_phrases,opt_out:mat_bhejo
+M182,job_guarantee_question,0.93,rules,false,job_guarantee_and_placement,career:job_placement|guarantee
+M183,job_guarantee_question,0.93,rules,false,job_guarantee_and_placement,career:job_placement|guarantee
+M184,job_guarantee_question,0.93,rules,false,job_guarantee_and_placement,course:course_module; career:internship
+M185,course_access,0.91,rules,false,course_and_content_access,course:course_module|playback_visibility
+M186,login_issue,0.92,rules,false,login_and_auth_issues,auth:login_logout|user_account_error
+M187,refund_request,0.95,rules,false,refund_explicit|refund_general,refund:refund|by_mistake
+M188,login_issue,0.92,rules,false,login_and_auth_issues,course:course_module; auth:login_logout
+M189,course_access,0.91,rules,false,course_and_content_access,course:course_module|playback_visibility
+M190,course_access,0.91,rules,false,course_and_content_access,course:course_module|purchased_find
+M191,job_guarantee_question,0.93,rules,false,job_guarantee_and_placement,course:course_module; career:job_placement
+M192,course_access,0.91,rules,false,course_and_content_access,course:course_module|playback_visibility
+M193,stop_messages,0.95,rules,false,stop_opt_out_phrases,opt_out:mat_bhejo
+M194,stop_messages,0.95,rules,false,stop_directive_standalone,opt_out:stop
+M195,payment_failed,0.94,rules,false,payment_failed_and_deducted,payment:paid|payment_word|failed_pending; pricing:price_fee
+M196,certificate_not_received,0.92,rules,false,certificate_delivery_and_download,certificate:certificate|test_completion|download_pdf
+M197,price_question,0.91,rules,false,pricing_discounts_and_emi,pricing:discount
+M198,payment_failed,0.94,rules,false,payment_failed_and_deducted,payment:payment_word|debited_deducted|failed_pending
+M199,stop_messages,0.95,rules,false,stop_opt_out_phrases,opt_out:unsubscribe
+M200,job_guarantee_question,0.93,rules,false,job_guarantee_and_placement,certificate:certificate; career:companies_call

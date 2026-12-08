@@ -1,0 +1,41 @@
+eval_id,message,true_intent,language_style,difficulty,notes
+HO_01,"txn failed on gpay, amt debited twice",payment_failed,english,abbreviation,Abbreviated UPI transaction failure with double debit
+HO_02,"phonepe se pyment kra tha, bank se rs 249 kat gye pr receipt nhi aayi",payment_failed,hinglish,spelling_variation,Hinglish misspelled payment with bank deduction and missing receipt
+HO_03,money left my bank account but course did not activate,payment_failed,english,negation,Payment debit paired with negation of course activation
+HO_04,card declined,payment_failed,english,short,Two-word card payment failure
+HO_05,"fee pay ki 2 ghante pehle, abhi bhi pay now button dikha raha hai",payment_failed,hinglish,overlapping_intent,Fee already paid but pay button persists instead of access
+HO_06,please cancel my enrollment and issue a full refund,refund_request,english,standard,Explicit English enrollment cancellation and full refund request
+HO_07,"glti se 2 bar buy ho gya, 1 ka rfnd bhej do pls",refund_request,hinglish,abbreviation,Hinglish double-purchase accident using abbreviations glti/rfnd/pls
+HO_08,"ye course mere kaam ka nahi h, paise lauta do",refund_request,hinglish,negation,Negation of course usefulness with Hindi money-return phrase
+HO_09,money back,refund_request,english,short,Two-word refund demand
+HO_10,"my payment went through for the wrong batch, can I get it reversed?",refund_request,english,overlapping_intent,"Mentions payment and batch, but core intent is reversing wrong purchase"
+HO_11,I completed all quizzes last week yet my completion certificate is still missing,certificate_not_received,english,standard,Completed quizzes with missing completion certificate
+HO_12,"assgnment sbmit kr diya, certifcate kb bhejoge",certificate_not_received,hinglish,spelling_variation,Hinglish typos assgnment/certifcate asking certificate dispatch timing
+HO_13,exam clear ho gya fir bhi portal pe certificate show nahi kr rha,certificate_not_received,hinglish,negation,Passed exam paired with negation that certificate is not showing
+HO_14,no cert,certificate_not_received,english,short,Abbreviated two-word missing certificate message
+HO_15,"I paid the extra exam fee, where do I download my verified certificate?",certificate_not_received,english,overlapping_intent,"Mentions paying fee, but asks where to download certificate"
+HO_16,it says invalid credentials whenever I sign in with Google,login_issue,english,standard,Explicit sign-in invalid credentials error
+HO_17,"mob no change kia h, ab purane num pr otp nhi aa rha",login_issue,hinglish,abbreviation,Mobile number change OTP issue with abbreviations mob/no/num/pr/nhi
+HO_18,verification code never reached my email so I cannot log in,login_issue,english,negation,Negation on verification code delivery preventing sign-in
+HO_19,signin error,login_issue,english,short,Two-word authentication failure fragment
+HO_20,course kharidne ke baad id block dikha rha hai,login_issue,hinglish,overlapping_intent,"Mentions course purchase, but symptom is blocked login ID"
+HO_21,the PDF notes inside week 2 won't open on Android,course_access,english,standard,Course study notes inside week 2 fail to open
+HO_22,"recrded clas play nhi ho rhi, sirf buffering hoti h",course_access,hinglish,spelling_variation,Misspelled recorded class buffering playback issue in Hinglish
+HO_23,audio stopped playing midway through lecture 4,course_access,english,negation,Playback stoppage in lecture 4 using stopped without opt-out intent
+HO_24,video blank,course_access,english,short,Two-word broken course video playback message
+HO_25,can someone unlock the bonus lessons? I already cleared the payment last night,course_access,english,overlapping_intent,"Mentions cleared payment, asks to unlock locked bonus lessons"
+HO_26,what is the total fee including GST for the Python track?,price_question,english,standard,Total course fee and GST breakdown question
+HO_27,clg students k lie koi offer ya coupon h kya?,price_question,hinglish,abbreviation,Abbreviated Hinglish student offer and coupon inquiry
+HO_28,"I don't have a credit card, is there any no-cost installment plan?",price_question,english,negation,Negation of credit card inside installment pricing inquiry
+HO_29,kitne paise?,price_question,hinglish,short,Short colloquial Hindi cost inquiry
+HO_30,kya 1499 me live doubt classes aur job portal access dono included hain?,price_question,hinglish,overlapping_intent,"Mentions job portal, asks what is included in the 1499 price"
+HO_31,do you provide placement assistance or mock interviews for freshers?,job_guarantee_question,english,standard,Placement support and mock interview inquiry
+HO_32,"placemnt ka kya scene h, salary packge kitna milta h?",job_guarantee_question,hinglish,spelling_variation,Hinglish placement and salary package question with typos
+HO_33,"if I don't get shortlisted after finishing, do you still refer students?",job_guarantee_question,english,negation,Conditional negation asking about post-course job referrals
+HO_34,guaranteed job?,job_guarantee_question,english,short,Two-word job guarantee question
+HO_35,certificate lene ke baad Naukri lagne ke kitne chances hain?,job_guarantee_question,hinglish,overlapping_intent,"Mentions certificate, asks about chances of getting hired"
+HO_36,please remove me from your promotional broadcast list,stop_messages,english,standard,Explicit broadcast list opt-out request
+HO_37,"msg mt bhejo yr, roz roz notification aata h",stop_messages,hinglish,abbreviation,Hinglish abbreviated opt-out request msg/mt/yr/h
+HO_38,"I am no longer interested, do not text me again",stop_messages,english,negation,Negative opt-out instruction to stop texting
+HO_39,band karo,stop_messages,hinglish,short,Two-word Hindi stop messaging command
+HO_40,"already bought the course from another number, please stop sending reminder offers",stop_messages,english,overlapping_intent,"Mentions course purchase, primary request is stopping reminder offers"
